@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat bot</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+            margin: 0%;
+            padding: 0%;
+            overflow: hidden;
+        }
+
+        body {
+            margin: 0 auto;
+            /* background-color: #222; */
+            background-image: url("static/css/HD-wallpaper-red-windows-11-logo-windows-11.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            overflow: hidden;
+        }
+
+        .text {
+            text-align: center;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0));
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border-radius: 19px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            border-radius: 20px;
+            /* bottom: 20px; */
+            width: auto;
+            padding: 10px;
+            height: auto;
+            font-size: 60px;
+            color: aliceblue;
+            margin: 0;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            -ms-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+            display: flex;
+            flex-direction: column;
+        }
+        button{
+            padding: 12px 25px;
+            font-size: 16px;
+            background-color: transparent;
+            border: solid 1px #fff;
+            border-radius: 20px;
+           color: #fff;
+        }
+        button:hover{
+            background-color: #fff;
+            color: #000;;
+        }
+        .img{
+            position: absolute;
+            margin-left: auto;
+            margin-right: auto;
+            
+        }
+        @media screen and (max-width:600px) {
+            .text {
+           
+            /* bottom: 20px; */
+            font-size: 40px;
+            color: aliceblue;
+            margin: 0;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            -ms-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+            padding: 20px;
+        }
+        button{
+            padding: 12px 25px;
+            font-size: 20px;
+            background-color: transparent;
+            border: solid 1px #fff;
+            border-radius: 20px;
+           color: #fff;
+        }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="text">
+        <div>Hello, Let's meet our AI..</div>
+        <img src="static/casual-life-3d-side-view-of-young-woman-sitting-and-waving-at-robot (1).png">
+        <button id="btn">
+            Start Chat
+        </button>
+    </div>
+    <script>
+        var groupContainer = document.getElementById("btn");
+        if (groupContainer) {
+          groupContainer.addEventListener("click", function (e) {
+            window.location.href = "happy.html";
+          });
+        }
+        </script>
+    
+</body>
+
+</html>
